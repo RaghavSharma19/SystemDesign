@@ -1,0 +1,98 @@
+# ===============================
+# .NET / C# Build Outputs
+# ===============================
+bin/
+obj/
+out/
+
+# ===============================
+# Visual Studio
+# ===============================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ===============================
+# Visual Studio Code
+# ===============================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ===============================
+# Rider / JetBrains
+# ===============================
+.idea/
+*.iml
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# NuGet
+# ===============================
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.assets.json
+
+# ===============================
+# Test Results
+# ===============================
+TestResults/
+
+# ===============================
+# Coverage
+# ===============================
+coverage/
+*.coverage
+*.coveragexml
+
+# ===============================
+# User Secrets / Env
+# ===============================
+.env
+.env.*
+secrets.json
+
+# ===============================
+# Publish Outputs
+# ===============================
+publish/
+*.publish.xml
+
+# ===============================
+# Backup / Temp
+# ===============================
+*.bak
+*.tmp
+*.temp
+*.swp
+
+# ===============================
+# ReSharper
+# ===============================
+_ReSharper*/
+*.[Rr]e[Ss]harper
+
+# ===============================
+# Optional: Ignore all EXE/DLL
+# (Uncomment if needed)
+# ===============================
+# *.exe
+# *.dll
